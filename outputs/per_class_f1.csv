@@ -1,0 +1,7 @@
+model,convnet,convnet,convnet_noaug,convnet_noaug,resnet18,resnet18,resnet18_frozen,resnet18_frozen,resnet18_nocw,resnet18_nocw,vit,vit
+split,test_same,test_unseen,test_same,test_unseen,test_same,test_unseen,test_same,test_unseen,test_same,test_unseen,test_same,test_unseen
+class,,,,,,,,,,,,
+D00,0.7631,0.502,0.744,0.388,0.8138,0.6408,0.5371,0.4474,0.8124,0.577,0.8639,0.6415
+D10,0.7307,0.1178,0.7942,0.0957,0.8077,0.2327,0.4218,0.0927,0.8386,0.1334,0.8904,0.2722
+D20,0.7854,0.2321,0.8221,0.4942,0.8611,0.5817,0.6984,0.5051,0.8696,0.5276,0.9088,0.5856
+D40,0.8176,0.4858,0.8325,0.2312,0.9204,0.6484,0.6826,0.4001,0.9127,0.3994,0.9544,0.6342
